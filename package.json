@@ -1,0 +1,22 @@
+{
+  "name": "feishu-bot",
+  "version": "1.0.0",
+  "description": "开发文档：https://open.feishu.cn/document/server-docs/server-side-sdk",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "check-env": "node scripts/check-env.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.56.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
